@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Video Motion Berbasis Kode — Rendi Wija Kusuma</title>
+    <meta name="description" content="Video pembelajaran 1920×1080 yang seluruh adegannya ditulis sebagai komponen React dan disinkronkan oleh satu berkas timeline.">
+    <link rel="canonical" href="https://rendiwkus.github.io/website-personal/proyek/video-motion-remotion">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="Rendi Wija Kusuma">
+    <meta property="og:title" content="Video Motion Berbasis Kode — Rendi Wija Kusuma">
+    <meta property="og:description" content="Video pembelajaran 1920×1080 yang seluruh adegannya ditulis sebagai komponen React dan disinkronkan oleh satu berkas timeline.">
+    <meta property="og:url" content="https://rendiwkus.github.io/website-personal/proyek/video-motion-remotion">
+    <meta property="og:image" content="https://rendiwkus.github.io/website-personal/images/og.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="https://rendiwkus.github.io/website-personal/favicon.svg" type="image/svg+xml">
+    <script>if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-reveal');</script>
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+    <link rel="stylesheet" href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600|instrument-serif:400,400i&display=swap">
+    <link rel="stylesheet" href="https://rendiwkus.github.io/website-personal/css/site.css?v=1796719990">
+</head>
+<body>
+    <a class="skip-link" href="#main">Lompat ke isi</a>
+    <div class="scroll-progress" data-progress aria-hidden="true"></div>
+
+    <header class="site-head">
+        <div class="wrap site-head__inner">
+            <a class="brand" href="https://rendiwkus.github.io/website-personal">Rendi Wija Kusuma</a>
+
+            <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+                Menu
+            </button>
+
+            <nav class="nav" id="site-nav" aria-label="Navigasi utama">
+                                                        <a href="https://rendiwkus.github.io/website-personal" >Beranda</a>
+                                                        <a href="https://rendiwkus.github.io/website-personal/tentang" >Tentang</a>
+                                                        <a href="https://rendiwkus.github.io/website-personal/proyek"  aria-current="page" >Proyek</a>
+                                                        <a href="https://rendiwkus.github.io/website-personal/kontak" >Kontak</a>
+                            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+            <header class="wrap page-head">
+        <a class="mono muted link-plain back-link" href="https://rendiwkus.github.io/website-personal/proyek">&larr; Semua proyek</a>
+        <p class="eyebrow eyebrow--accent">Media</p>
+        <h1 class="display display--project">Video Motion Berbasis Kode</h1>
+        <p class="lead page-head__lead">Video pembelajaran 1920×1080 yang seluruh adegannya ditulis sebagai komponen React dan disinkronkan oleh satu berkas timeline.</p>
+    </header>
+
+    <section class="section section--tight">
+        <div class="wrap detail-grid">
+            <div class="detail-meta" data-reveal>
+                <dl>
+                    <div>
+                        <dt>Status</dt>
+                        <dd>
+                            <span class="status status--in-progress">Dalam pengerjaan</span>
+                        </dd>
+                    </div>
+
+                                            <div>
+                            <dt>Peran</dt>
+                            <dd>Penulis naskah, animator, editor</dd>
+                        </div>
+                    
+                    
+                                            <div>
+                            <dt>Teknologi</dt>
+                            <dd>Remotion, React, TypeScript, FFmpeg, ElevenLabs</dd>
+                        </div>
+                    
+                                    </dl>
+            </div>
+
+            <div class="detail-body">
+                                    <section data-reveal>
+                        <h2>Latar</h2>
+                        <p>Video pembelajaran biasanya dirakit manual di aplikasi editor. Revisi kecil menyentuh banyak klip sekaligus, dan membuat ulang versi berbeda berarti mengulang hampir seluruh pekerjaan.</p>
+                    </section>
+                
+                                    <section data-reveal>
+                        <h2>Pendekatan</h2>
+                        <p>Setiap adegan menjadi komponen React, sementara durasi, teks, dan narasi dibaca dari satu berkas timeline. Revisi dilakukan di berkas itu, lalu render ulang menghasilkan video baru tanpa membuka aplikasi editor.</p>
+                    </section>
+                
+                                    <section data-reveal>
+                        <h2>Yang saya kerjakan</h2>
+                        <ol>
+                                                            <li>Menulis naskah dan memecahnya menjadi adegan bertiming.</li>
+                                                            <li>Membangun komponen adegan beserta objek pendukung di dalamnya.</li>
+                                                            <li>Menjalankan render produksi dan memeriksa hasil per frame sebelum dinyatakan selesai.</li>
+                                                    </ol>
+                    </section>
+                
+                                    <section data-reveal>
+                        <h2>Hasil</h2>
+                        <p>Render final 1920×1080 30 fps selesai tanpa error: 4.317 frame, durasi 2 menit 24 detik.</p>
+                    </section>
+                
+                                    <section class="callout" data-reveal>
+                        <h2>Keterbatasan</h2>
+                        <p>Berkas audio (voice-over dan efek suara) masih dirakit terpisah dari pipeline render.</p>
+                    </section>
+                            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="site-foot">
+        <div class="wrap">
+            <div class="site-foot__grid">
+                <div>
+                    <p class="site-foot__note">Menulis kode, merangkai media, mengotomasi pekerjaan yang berulang. Singaraja, Bali.</p>
+                </div>
+                <div class="site-foot__links">
+                    <a href="https://github.com/rendiwkus" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.instagram.com/rendi_w15" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://www.tiktok.com/@rendixv" target="_blank" rel="noopener noreferrer">TikTok</a>
+                                                            <a href="https://rendiwkus.github.io/website-personal/proyek">Proyek</a>
+                </div>
+            </div>
+            <div class="site-foot__bottom">
+                <span>&copy; 2026 Rendi Wija Kusuma</span>
+                <span>Dibangun dengan Laravel &middot; tanpa kerangka CSS</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://rendiwkus.github.io/website-personal/js/site.js?v=1796720349" defer></script>
+</body>
+</html>

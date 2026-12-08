@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alur Kerja Multi-Agent untuk Produksi Konten — Rendi Wija Kusuma</title>
+    <meta name="description" content="Satu orkestrator membagi tugas ke agent spesialis — peneliti, penulis, desainer, pemeriksa — lalu menggabungkan hasilnya.">
+    <link rel="canonical" href="https://rendiwkus.github.io/website-personal/proyek/alur-kerja-multi-agent">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="Rendi Wija Kusuma">
+    <meta property="og:title" content="Alur Kerja Multi-Agent untuk Produksi Konten — Rendi Wija Kusuma">
+    <meta property="og:description" content="Satu orkestrator membagi tugas ke agent spesialis — peneliti, penulis, desainer, pemeriksa — lalu menggabungkan hasilnya.">
+    <meta property="og:url" content="https://rendiwkus.github.io/website-personal/proyek/alur-kerja-multi-agent">
+    <meta property="og:image" content="https://rendiwkus.github.io/website-personal/images/og.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="https://rendiwkus.github.io/website-personal/favicon.svg" type="image/svg+xml">
+    <script>if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-reveal');</script>
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+    <link rel="stylesheet" href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600|instrument-serif:400,400i&display=swap">
+    <link rel="stylesheet" href="https://rendiwkus.github.io/website-personal/css/site.css?v=1796719990">
+</head>
+<body>
+    <a class="skip-link" href="#main">Lompat ke isi</a>
+    <div class="scroll-progress" data-progress aria-hidden="true"></div>
+
+    <header class="site-head">
+        <div class="wrap site-head__inner">
+            <a class="brand" href="https://rendiwkus.github.io/website-personal">Rendi Wija Kusuma</a>
+
+            <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+                Menu
+            </button>
+
+            <nav class="nav" id="site-nav" aria-label="Navigasi utama">
+                                                        <a href="https://rendiwkus.github.io/website-personal" >Beranda</a>
+                                                        <a href="https://rendiwkus.github.io/website-personal/tentang" >Tentang</a>
+                                                        <a href="https://rendiwkus.github.io/website-personal/proyek"  aria-current="page" >Proyek</a>
+                                                        <a href="https://rendiwkus.github.io/website-personal/kontak" >Kontak</a>
+                            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+            <header class="wrap page-head">
+        <a class="mono muted link-plain back-link" href="https://rendiwkus.github.io/website-personal/proyek">&larr; Semua proyek</a>
+        <p class="eyebrow eyebrow--accent">AI &amp; otomasi</p>
+        <h1 class="display display--project">Alur Kerja Multi-Agent untuk Produksi Konten</h1>
+        <p class="lead page-head__lead">Satu orkestrator membagi tugas ke agent spesialis — peneliti, penulis, desainer, pemeriksa — lalu menggabungkan hasilnya.</p>
+    </header>
+
+    <section class="section section--tight">
+        <div class="wrap detail-grid">
+            <div class="detail-meta" data-reveal>
+                <dl>
+                    <div>
+                        <dt>Status</dt>
+                        <dd>
+                            <span class="status status--in-progress">Dalam pengerjaan</span>
+                        </dd>
+                    </div>
+
+                                            <div>
+                            <dt>Peran</dt>
+                            <dd>Perancang alur dan operator</dd>
+                        </div>
+                    
+                    
+                                            <div>
+                            <dt>Teknologi</dt>
+                            <dd>Hermes Agent, LLM lokal (endpoint kompatibel OpenAI), Node.js, Python, Markdown</dd>
+                        </div>
+                    
+                                    </dl>
+            </div>
+
+            <div class="detail-body">
+                                    <section data-reveal>
+                        <h2>Latar</h2>
+                        <p>Pekerjaan konten berulang dan berpindah-pindah alat: cari referensi, tulis, rancang tampilan, periksa. Setiap perpindahan menambah waktu dan menghilangkan konteks yang sudah dikumpulkan.</p>
+                    </section>
+                
+                                    <section data-reveal>
+                        <h2>Pendekatan</h2>
+                        <p>Memecah pekerjaan ke beberapa agent dengan tanggung jawab sempit dan menaruh satu orkestrator di depan untuk membagi tugas serta memeriksa hasil sebelum diteruskan. Model bahasa dijalankan di server sendiri agar biaya dan data tetap terkendali.</p>
+                    </section>
+                
+                                    <section data-reveal>
+                        <h2>Yang saya kerjakan</h2>
+                        <ol>
+                                                            <li>Menulis instruksi peran untuk setiap agent beserta batas tugasnya.</li>
+                                                            <li>Menyusun alur serah-terima tugas dan format keluaran antar agent.</li>
+                                                            <li>Menghubungkan agent ke server LLM lokal dan alat kerja seperti berkas, terminal, dan peramban.</li>
+                                                    </ol>
+                    </section>
+                
+                                    <section data-reveal>
+                        <h2>Hasil</h2>
+                        <p>Alur berjalan dari awal sampai akhir: riset, penulisan, perancangan tampilan, dan pemeriksaan dikerjakan agent terpisah dengan satu titik koordinasi.</p>
+                    </section>
+                
+                                    <section class="callout" data-reveal>
+                        <h2>Keterbatasan</h2>
+                        <p>Kualitas keluaran sangat bergantung pada kejelasan instruksi, dan pemeriksaan akhir tetap dilakukan manual.</p>
+                    </section>
+                            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="site-foot">
+        <div class="wrap">
+            <div class="site-foot__grid">
+                <div>
+                    <p class="site-foot__note">Menulis kode, merangkai media, mengotomasi pekerjaan yang berulang. Singaraja, Bali.</p>
+                </div>
+                <div class="site-foot__links">
+                    <a href="https://github.com/rendiwkus" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.instagram.com/rendi_w15" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://www.tiktok.com/@rendixv" target="_blank" rel="noopener noreferrer">TikTok</a>
+                                                            <a href="https://rendiwkus.github.io/website-personal/proyek">Proyek</a>
+                </div>
+            </div>
+            <div class="site-foot__bottom">
+                <span>&copy; 2026 Rendi Wija Kusuma</span>
+                <span>Dibangun dengan Laravel &middot; tanpa kerangka CSS</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://rendiwkus.github.io/website-personal/js/site.js?v=1796720349" defer></script>
+</body>
+</html>
